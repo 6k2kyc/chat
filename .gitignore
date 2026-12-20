@@ -1,0 +1,14 @@
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+ios/build/
+ios/*.xcodeproj/
+Payload/
+*.ipa
+android/app/src/main/assets/
+.idea/
+*.iml
+.DS_Store
+android/keystore/
+*.jks
